@@ -47,15 +47,3 @@ This project demonstrates practical usage of APIs in frontend development.
 - Event handling
 - API data handling
 
----
-
-## 📂 Project Structure
-
-```text
-Currency-Converter/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-
